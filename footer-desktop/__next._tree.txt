@@ -1,4 +1,4 @@
-:HL["/flora-portfolio-site/_next/static/chunks/0l4pna9-1e129.css","style"]
+:HL["/flora-fang-design/_next/static/chunks/0l4pna9-1e129.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"footer-desktop","h":96,"c":"$Q2"}]]
-0:{"b":"zv6qOsN7ves2T01-LFyyL","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"5iwk7zpBx2LmNfQwTsRAI","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
