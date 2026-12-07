@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Graffiti City — interactive model</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:13px/1.4 Arial,sans-serif;color:#262626;background:#fff}a{color:inherit}header{display:flex;align-items:center;gap:14px;border-bottom:1px solid #d8d8d8;padding:8px 12px;font-size:12px}header strong{background:#ed225d;color:#fff;font:italic 700 21px Georgia;padding:1px 5px}header .title{font-weight:600}header a{margin-left:auto;text-decoration:underline;font-size:11px}main{display:grid;grid-template-columns:1fr 1fr;height:calc(100dvh - 43px);min-height:180px}.code,.preview{min-width:0;display:flex;flex-direction:column;overflow:hidden}.code{border-right:1px solid #dedede}.bar{padding:8px 10px;font-size:11px;background:#f6f6f6;border-bottom:1px solid #ddd;display:flex;justify-content:space-between;align-items:center;min-height:33px}.bar button{font:inherit;color:#333;background:white;border:1px solid #ccc;border-radius:3px;padding:3px 7px;cursor:pointer}pre{margin:0;padding:14px 10px;overflow:auto;flex:1;font:11px/1.65 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre;tab-size:2;color:#313131}.keyword{color:#b31568}.string{color:#227d7a}.comment{color:#767676}.viewport{flex:1;position:relative;min-height:0;background:#f2f2f2}canvas{position:absolute;width:100%;height:100%;display:block;touch-action:none;cursor:grab;outline-offset:-3px}canvas:active{cursor:grabbing}.help{position:absolute;bottom:8px;left:0;right:0;text-align:center;font-size:10px;color:#777;pointer-events:none}.status{position:absolute;inset:0;display:grid;place-items:center;background:#f2f2f2;font-size:12px}.fallback{width:90%;max-height:85%;object-fit:contain}.status[hidden]{display:none}@media(max-width:450px){header{gap:8px;padding:6px 8px}header a{font-size:10px}main{grid-template-columns:1fr;grid-template-rows:40% 60%;height:calc(100dvh - 39px)}.code{border-right:0;border-bottom:1px solid #ddd}pre{font-size:10px;padding:8px}}
+</style></head><body>
+<header><strong>p5*</strong><span class="title">Graffiti City</span><a href="https://editor.p5js.org/zfang32/sketches/CDJQEP7be" target="_blank" rel="noopener noreferrer">Open original sketch ↗</a></header>
+<main><section class="code" aria-label="Sketch code"><div class="bar"><span>sketch.js</span><span>Read-only excerpt</span></div><pre><span class="comment">// Manhattan graffiti data visualization</span>
+<span class="keyword">let</span> graffitiData, manhattanBorder;
+<span class="keyword">let</span> scale = 5;
+<span class="keyword">let</span> cols, rows;
+<span class="keyword">let</span> w = 800;
+<span class="keyword">let</span> h = 800;
+<span class="keyword">let</span> terrain = [];
+<span class="keyword">let</span> startColor, endColor;
+<span class="keyword">let</span> terrainModel;
+<span class="keyword">let</span> saveBtn;
+
+<span class="keyword">function</span> preload() {
+  <span class="comment">// Load graffiti locations</span>
+  graffitiData = loadJSON(
+    <span class="string">"Manhattan_Graffiti_Simplified.json"</span>
+  );
+  <span class="comment">// Load the Manhattan boundary</span>
+  manhattanBorder = loadJSON(
+    <span class="string">"https://data.cityofnewyork.us/..."</span>
+  );
+}
+
+<span class="comment">// Orbit preview uses the exported STL</span></pre></section>
+<section class="preview" aria-label="Interactive 3D preview"><div class="bar"><span>Preview</span><button id="reset" type="button">Reset view</button></div><div class="viewport"><canvas id="model" tabindex="0" aria-label="Manhattan graffiti sculpture. Drag or use arrow keys to rotate."></canvas><div class="help">Drag to rotate · Scroll to zoom</div><div id="status" class="status">Loading 3D model…</div></div></section></main>
+<script src="orbit.js"></script></body></html>

@@ -1,0 +1,145 @@
+1:"$Sreact.fragment"
+2:"/flora-portfolio-site/_next/static/chunks/3qfy96eoyh-ek.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+8:"/flora-portfolio-site/_next/static/chunks/13jyijrxk8pjs.js"
+9:"/flora-portfolio-site/_next/static/chunks/3gaiav58bln17.js"
+a:I[89594,["$2","$8","$9"],"Portfolio"]
+10:"ViewportBoundary"
+11:I[97367,["$2"],"$10"]
+13:"MetadataBoundary"
+14:I[97367,["$2"],"$13"]
+15:"$Sreact.suspense"
+17:I[68027,["$2"],"default",1]
+:HL["/flora-portfolio-site/_next/static/chunks/0l4pna9-1e129.css","style"]
+6:X
+b:T31b4,<a aria-label="Close project" class="project-overlay-close" href="#" rel="close-overlay"><span>Close project</span></a>
+<header class="graffiti-intro">
+  <h2>Graffiti City</h2>
+  <div class="graffiti-intro-columns">
+    <p class="graffiti-category">Data Visualization / 3D Modeling / Creative Coding</p>
+    <div class="graffiti-description"><p>This project is a data visualization of Manhattan graffiti. I selected this dataset to highlight the stark contrasts in graffiti density across different neighborhoods. Each graffiti instance is represented as a small cube of varying sizes, allowing overlaps to create a “graffiti city” effect.</p><p>After 3D printing the model, I hand-painted graffiti on each side of the sculpture, bringing it to life with diverse graphics and enhancing its visual richness from every angle.</p></div>
+  </div>
+</header>
+<div class="graffiti-hero"><media-item hash="LOCAL_GRAFFITI_HERO" alt="Original STL model transitioning into the hand-painted Manhattan graffiti sculpture" scale="100"></media-item></div>
+<section class="graffiti-process" aria-label="Design and fabrication process">
+  <div class="graffiti-editor-row"><iframe title="Graffiti City interactive 3D sketch preview" srcdoc="&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;&lt;base href=&quot;/flora-portfolio-site/graffiti-city/&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;&lt;title&gt;Graffiti City — interactive model&lt;/title&gt;
+&lt;style&gt;
+*{box-sizing:border-box}body{margin:0;font:13px/1.4 Arial,sans-serif;color:#262626;background:#fff}a{color:inherit}header{display:flex;align-items:center;gap:14px;border-bottom:1px solid #d8d8d8;padding:8px 12px;font-size:12px}header strong{background:#ed225d;color:#fff;font:italic 700 21px Georgia;padding:1px 5px}header .title{font-weight:600}header a{margin-left:auto;text-decoration:underline;font-size:11px}main{display:grid;grid-template-columns:1fr 1fr;height:calc(100dvh - 43px);min-height:180px}.code,.preview{min-width:0;display:flex;flex-direction:column;overflow:hidden}.code{border-right:1px solid #dedede}.bar{padding:8px 10px;font-size:11px;background:#f6f6f6;border-bottom:1px solid #ddd;display:flex;justify-content:space-between;align-items:center;min-height:33px}.bar button{font:inherit;color:#333;background:white;border:1px solid #ccc;border-radius:3px;padding:3px 7px;cursor:pointer}pre{margin:0;padding:14px 10px;overflow:auto;flex:1;font:11px/1.65 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre;tab-size:2;color:#313131}.keyword{color:#b31568}.string{color:#227d7a}.comment{color:#767676}.viewport{flex:1;position:relative;min-height:0;background:#f2f2f2}canvas{position:absolute;width:100%;height:100%;display:block;touch-action:none;cursor:grab;outline-offset:-3px}canvas:active{cursor:grabbing}.help{position:absolute;bottom:8px;left:0;right:0;text-align:center;font-size:10px;color:#777;pointer-events:none}.status{position:absolute;inset:0;display:grid;place-items:center;background:#f2f2f2;font-size:12px}.fallback{width:90%;max-height:85%;object-fit:contain}.status[hidden]{display:none}@media(max-width:450px){header{gap:8px;padding:6px 8px}header a{font-size:10px}main{grid-template-columns:1fr;grid-template-rows:40% 60%;height:calc(100dvh - 39px)}.code{border-right:0;border-bottom:1px solid #ddd}pre{font-size:10px;padding:8px}}
+&lt;/style&gt;&lt;/head&gt;&lt;body&gt;
+&lt;header&gt;&lt;strong&gt;p5*&lt;/strong&gt;&lt;span class=&quot;title&quot;&gt;Graffiti City&lt;/span&gt;&lt;a href=&quot;https://editor.p5js.org/zfang32/sketches/CDJQEP7be&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Open original sketch ↗&lt;/a&gt;&lt;/header&gt;
+&lt;main&gt;&lt;section class=&quot;code&quot; aria-label=&quot;Sketch code&quot;&gt;&lt;div class=&quot;bar&quot;&gt;&lt;span&gt;sketch.js&lt;/span&gt;&lt;span&gt;Read-only excerpt&lt;/span&gt;&lt;/div&gt;&lt;pre&gt;&lt;span class=&quot;comment&quot;&gt;// Manhattan graffiti data visualization&lt;/span&gt;
+&lt;span class=&quot;keyword&quot;&gt;let&lt;/span&gt; graffitiData, manhattanBorder;
+&lt;span class=&quot;keyword&quot;&gt;let&lt;/span&gt; scale = 5;
+&lt;span class=&quot;keyword&quot;&gt;let&lt;/span&gt; cols, rows;
+&lt;span class=&quot;keyword&quot;&gt;let&lt;/span&gt; w = 800;
+&lt;span class=&quot;keyword&quot;&gt;let&lt;/span&gt; h = 800;
+&lt;span class=&quot;keyword&quot;&gt;let&lt;/span&gt; terrain = [];
+&lt;span class=&quot;keyword&quot;&gt;let&lt;/span&gt; startColor, endColor;
+&lt;span class=&quot;keyword&quot;&gt;let&lt;/span&gt; terrainModel;
+&lt;span class=&quot;keyword&quot;&gt;let&lt;/span&gt; saveBtn;
+
+&lt;span class=&quot;keyword&quot;&gt;function&lt;/span&gt; preload() {
+  &lt;span class=&quot;comment&quot;&gt;// Load graffiti locations&lt;/span&gt;
+  graffitiData = loadJSON(
+    &lt;span class=&quot;string&quot;&gt;&quot;Manhattan_Graffiti_Simplified.json&quot;&lt;/span&gt;
+  );
+  &lt;span class=&quot;comment&quot;&gt;// Load the Manhattan boundary&lt;/span&gt;
+  manhattanBorder = loadJSON(
+    &lt;span class=&quot;string&quot;&gt;&quot;https://data.cityofnewyork.us/...&quot;&lt;/span&gt;
+  );
+}
+
+&lt;span class=&quot;comment&quot;&gt;// Orbit preview uses the exported STL&lt;/span&gt;&lt;/pre&gt;&lt;/section&gt;
+&lt;section class=&quot;preview&quot; aria-label=&quot;Interactive 3D preview&quot;&gt;&lt;div class=&quot;bar&quot;&gt;&lt;span&gt;Preview&lt;/span&gt;&lt;button id=&quot;reset&quot; type=&quot;button&quot;&gt;Reset view&lt;/button&gt;&lt;/div&gt;&lt;div class=&quot;viewport&quot;&gt;&lt;canvas id=&quot;model&quot; tabindex=&quot;0&quot; aria-label=&quot;Manhattan graffiti sculpture. Drag or use arrow keys to rotate.&quot;&gt;&lt;/canvas&gt;&lt;div class=&quot;help&quot;&gt;Drag to rotate · Scroll to zoom&lt;/div&gt;&lt;div id=&quot;status&quot; class=&quot;status&quot;&gt;Loading 3D model…&lt;/div&gt;&lt;/div&gt;&lt;/section&gt;&lt;/main&gt;
+&lt;script&gt;(() =&gt; {
+  const canvas = document.getElementById('model'), status = document.getElementById('status');
+  const gl = canvas.getContext('webgl', { antialias: true, alpha: false });
+  const fallback = () =&gt; { status.innerHTML = '&lt;img class=&quot;fallback&quot; src=&quot;model-poster.jpg&quot; alt=&quot;Manhattan graffiti sculpture&quot;&gt;'; status.hidden = false; };
+  if (!gl) { fallback(); return; }
+  const shader = (type, source) =&gt; { const s = gl.createShader(type); gl.shaderSource(s, source); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw Error(gl.getShaderInfoLog(s)); return s; };
+  const program = gl.createProgram();
+  gl.attachShader(program, shader(gl.VERTEX_SHADER, `attribute vec3 position; attribute vec3 normal; uniform vec3 right, up, view; uniform vec2 center, scale; varying float shade; void main(){vec2 xy=vec2(dot(position,right),dot(position,up));gl_Position=vec4((xy-center)*scale,-dot(position,view)*0.65,1.0);shade=0.35+0.48*max(0.0,dot(normalize(normal),normalize(vec3(-0.4,0.2,1.0))))+0.12*abs(normal.z);}`));
+  gl.attachShader(program, shader(gl.FRAGMENT_SHADER, `precision mediump float; varying float shade;void main(){gl_FragColor=vec4(vec3(shade*0.86,shade*0.87,shade*0.89),1.0);}`)); gl.linkProgram(program); gl.useProgram(program);
+  const uniform = name =&gt; gl.getUniformLocation(program,name);const rightU=uniform('right'),upU=uniform('up'),viewU=uniform('view'),centerU=uniform('center'),scaleU=uniform('scale');
+  let vertices, count=0, angle=4.9, elevation=.43, zoom=1, renderQueued=false;
+  const dot=(a,b)=&gt;a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
+  function draw(){renderQueued=false;if(!vertices)return;const dpr=Math.min(window.devicePixelRatio||1,2);const w=Math.max(1,Math.round(canvas.clientWidth*dpr)),h=Math.max(1,Math.round(canvas.clientHeight*dpr));if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h;}gl.viewport(0,0,w,h);gl.clearColor(.945,.945,.945,1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.enable(gl.DEPTH_TEST);const r=[-Math.sin(angle),Math.cos(angle),0],v=[Math.cos(angle)*Math.cos(elevation),Math.sin(angle)*Math.cos(elevation),Math.sin(elevation)],u=[-Math.sin(elevation)*Math.cos(angle),-Math.sin(elevation)*Math.sin(angle),Math.cos(elevation)];let l=Infinity,b=Infinity,R=-Infinity,T=-Infinity;for(let i=0;i&lt;vertices.length;i+=18){for(let j=0;j&lt;3;j++){let k=i+j*6;const q=[vertices[k],vertices[k+1],vertices[k+2]],x=dot(q,r),y=dot(q,u);l=Math.min(l,x);R=Math.max(R,x);b=Math.min(b,y);T=Math.max(T,y);}}const fit=Math.min(1.72/(R-l),1.62/(T-b)*h/w)*zoom;gl.uniform3fv(rightU,r);gl.uniform3fv(upU,u);gl.uniform3fv(viewU,v);gl.uniform2f(centerU,(l+R)/2,(b+T)/2);gl.uniform2f(scaleU,fit,fit*w/h);gl.drawArrays(gl.TRIANGLES,0,count);}
+  const queue=()=&gt;{if(!renderQueued){renderQueued=true;requestAnimationFrame(draw)}};
+  fetch('manhattan_graffiti.stl').then(r=&gt;{if(!r.ok)throw Error('Model unavailable');return r.arrayBuffer()}).then(data=&gt;{const dv=new DataView(data),n=dv.getUint32(80,true);if(n&gt;1000000||84+n*50&gt;data.byteLength)throw Error('Invalid STL');vertices=new Float32Array(n*18);for(let i=0;i&lt;n;i++){let o=84+i*50;const norm=[dv.getFloat32(o,true),dv.getFloat32(o+4,true),dv.getFloat32(o+8,true)];for(let j=0;j&lt;3;j++){let s=o+12+j*12,k=(i*3+j)*6;vertices[k]=(dv.getFloat32(s,true)-400)/800;vertices[k+1]=(dv.getFloat32(s+4,true)-400)/800;vertices[k+2]=dv.getFloat32(s+8,true)/800;vertices.set(norm,k+3);}}count=n*3;const buf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buf);gl.bufferData(gl.ARRAY_BUFFER,vertices,gl.STATIC_DRAW);for(const [name,offset] of [['position',0],['normal',12]]){const a=gl.getAttribLocation(program,name);gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,3,gl.FLOAT,false,24,offset);}status.hidden=true;queue();}).catch(fallback);
+  let pointer=null;canvas.addEventListener('pointerdown',e=&gt;{pointer={id:e.pointerId,x:e.clientX,y:e.clientY};canvas.setPointerCapture(e.pointerId);canvas.focus({preventScroll:true});});canvas.addEventListener('pointermove',e=&gt;{if(pointer?.id!==e.pointerId)return;angle+=(e.clientX-pointer.x)*.012;elevation=Math.max(-.35,Math.min(1.35,elevation+(e.clientY-pointer.y)*.009));pointer.x=e.clientX;pointer.y=e.clientY;queue();});for(const type of ['pointerup','pointercancel','lostpointercapture'])canvas.addEventListener(type,()=&gt;{pointer=null});canvas.addEventListener('wheel',e=&gt;{e.preventDefault();zoom=Math.max(.65,Math.min(2.4,zoom*Math.exp(-e.deltaY*.0015)));queue();},{passive:false});canvas.addEventListener('keydown',e=&gt;{if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key))return;e.preventDefault();if(e.key==='ArrowLeft')angle-=.15;if(e.key==='ArrowRight')angle+=.15;if(e.key==='ArrowUp')elevation=Math.min(1.35,elevation+.1);if(e.key==='ArrowDown')elevation=Math.max(-.35,elevation-.1);queue();});document.getElementById('reset').addEventListener('click',()=&gt;{angle=4.9;elevation=.43;zoom=1;queue();});new ResizeObserver(queue).observe(canvas);
+})();
+&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;
+" loading="lazy" allow="fullscreen"></iframe><p class="graffiti-callout">3D Data Visualization Using p5.js<br><span>(Drag to Rotate)</span></p></div>
+  <div class="graffiti-fabrication">
+    <div class="graffiti-printed"><div class="graffiti-print-images"><media-item hash="LOCAL_GRAFFITI_FRAME_1" alt="3D printing the Manhattan graffiti model"></media-item><media-item hash="LOCAL_GRAFFITI_FRAME_2" alt="The printed sculpture in front of the 3D printer"></media-item></div><p class="graffiti-callout">3D Printed Sculpture</p></div>
+    <div class="graffiti-painted"><media-item hash="LOCAL_GRAFFITI_FRAME_3" alt="Painting colorful graffiti onto the printed sculpture with a brush"></media-item><p class="graffiti-callout">Hand-Painted Graffiti</p></div>
+  </div>
+</section>
+<section class="graffiti-documentation" aria-label="Finished sculpture documentation">
+  <div class="graffiti-gallery-top"><div class="graffiti-overview"><media-item hash="LOCAL_GRAFFITI_FRAME_4" alt="The finished sculpture viewed diagonally from above"></media-item></div><div class="graffiti-detail-stack"><media-item hash="LOCAL_GRAFFITI_FRAME_5" alt="Close-up of hand-painted miniature graffiti columns"></media-item><media-item hash="LOCAL_GRAFFITI_FRAME_6" alt="Close-up of the tallest cluster of graffiti columns"></media-item></div></div>
+  <div class="graffiti-gallery-bottom"><media-item hash="LOCAL_GRAFFITI_FRAME_7" alt="The physical sculpture next to the original coding sketch on a laptop"></media-item><media-item hash="LOCAL_GRAFFITI_FRAME_8" alt="Side elevation of the finished Manhattan graffiti sculpture"></media-item></div>
+</section>
+c:T1265,/* Graffiti City — project-specific editorial layout. */
+#G3110114788.page, #G3110114788 .page-layout, #G3110114788 .page-content { background: #fff !important; color: #171717 !important; }
+#G3110114788 .page-layout, #G3110114788 .page-content { padding: 0 !important; border: 0 !important; max-width: none !important; }
+#G3110114788 bodycopy { display: block; font-family: Arial, Helvetica, sans-serif; line-height: 1.45; }
+#G3110114788 p { margin: 0; color: #171717; }
+#G3110114788 media-item { display: block; width: 100% !important; max-width: none !important; }
+#G3110114788 media-item figure { display: block; }
+#G3110114788 .original-image { display: block; width: 100%; height: auto; object-fit: contain; }
+#G3110114788 .graffiti-intro { padding: clamp(28px, 4vw, 72px) 3.8% clamp(24px, 2.7vw, 52px); }
+#G3110114788 .graffiti-intro h2 { margin: 0 0 clamp(12px,1.6vw,28px); font: 700 clamp(32px,4.2vw,76px)/1.08 Arial, Helvetica, sans-serif; letter-spacing: -.035em; color: #171717; }
+#G3110114788 .graffiti-intro-columns { display: grid; grid-template-columns: 43% minmax(0,1fr); gap: 3%; align-items: start; }
+#G3110114788 .graffiti-category { font-size: clamp(13px,1.35vw,23px); line-height: 1.4; }
+#G3110114788 .graffiti-description { font-size: clamp(14px,1.16vw,20px); line-height: 1.48; }
+#G3110114788 .graffiti-description p+p { margin-top: 1.3em; }
+#G3110114788 .graffiti-hero { width: 100%; }
+#G3110114788 .graffiti-process { padding: 13.5% 5% 0; }
+#G3110114788 .graffiti-editor-row { display: grid; grid-template-columns: minmax(0,64%) minmax(0,1fr); gap: 5.5%; align-items: end; }
+#G3110114788 .graffiti-editor-row iframe { display: block; width: 100%; aspect-ratio: 1.85; border: 1px solid #d5d5d5; background: #f5f5f5; }
+#G3110114788 .graffiti-callout { border: 2px dashed #868686; border-radius: 6px; padding: 12px 8px; text-align: center; font-weight: 700; font-size: clamp(12px,1.18vw,20px); line-height: 1.45; }
+#G3110114788 .graffiti-callout span { font-weight: 400; }
+#G3110114788 .graffiti-fabrication { display: grid; grid-template-columns: 52% minmax(0,34%); justify-content: space-between; align-items: start; margin-top: 8%; }
+#G3110114788 .graffiti-print-images { display: grid; grid-template-columns: 35% minmax(0,1fr); gap: 4%; align-items: stretch; }
+#G3110114788 .graffiti-print-images .original-image, #G3110114788 .graffiti-painted .original-image { aspect-ratio: auto; height: 21.5vw; object-fit: cover; }
+#G3110114788 .graffiti-printed .graffiti-callout, #G3110114788 .graffiti-painted .graffiti-callout { width: 58%; min-width: 150px; margin: 6% auto 0; }
+#G3110114788 .graffiti-painted .graffiti-callout { width: 88%; }
+#G3110114788 .graffiti-documentation { padding: 14% 6% 9%; }
+#G3110114788 .graffiti-gallery-top { display: grid; grid-template-columns: 48% 40%; justify-content: space-between; align-items: center; }
+#G3110114788 .graffiti-detail-stack { display: grid; gap: 5vw; }
+#G3110114788 .graffiti-gallery-bottom { display: grid; grid-template-columns: 40% 40%; justify-content: space-between; align-items: center; margin: 5.2% 0 0 4%; }
+#G3110114788 .graffiti-gallery-bottom > media-item:last-child { justify-self: end; }
+.content:has(#G3110114788) > .site-footer { margin-top: 0; padding: 2rem 3% 3rem; background: #fff; color: #171717; }
+@media (max-width:800px) {
+  #G3110114788 .graffiti-intro { padding: 28px 18px 22px; }
+  #G3110114788 .graffiti-intro-columns { grid-template-columns: 1fr; gap: 20px; }
+  #G3110114788 .graffiti-category { font-size: 14px; }
+  #G3110114788 .graffiti-description { font-size: 15px; }
+  #G3110114788 .graffiti-process { padding: 12% 5% 0; }
+  #G3110114788 .graffiti-editor-row { grid-template-columns: 1fr; gap: 16px; }
+  #G3110114788 .graffiti-editor-row iframe { aspect-ratio: 1.45; min-height: 280px; }
+  #G3110114788 .graffiti-editor-row .graffiti-callout { width: min(100%,280px); justify-self: center; }
+  #G3110114788 .graffiti-fabrication { grid-template-columns: 1fr; gap: 28px; }
+  #G3110114788 .graffiti-print-images .original-image, #G3110114788 .graffiti-painted .original-image { height: 37vw; }
+  #G3110114788 .graffiti-painted .original-image { height: auto; }
+  #G3110114788 .graffiti-printed .graffiti-callout, #G3110114788 .graffiti-painted .graffiti-callout { width: min(100%,280px); margin-top: 16px; }
+  #G3110114788 .graffiti-documentation { padding: 12% 5% 8%; }
+  #G3110114788 .graffiti-gallery-top, #G3110114788 .graffiti-gallery-bottom { grid-template-columns: 1fr; gap: 24px; }
+  #G3110114788 .graffiti-detail-stack { gap: 24px; }
+  #G3110114788 .graffiti-gallery-bottom { margin: 24px 0 0; }
+}
+@media (max-width:450px) { #G3110114788 .graffiti-editor-row iframe { min-height: 430px; } }
+7:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$La",null,{"pages":[{"id":"G3110114788","slug":"graffiti-citydetail","title":"Graffiti City/detail","kind":"project","file":"graffiti-citydetail.html","cssFile":"graffiti-citydetail.css","content":"$b","css":"$c"}],"media":{"LOCAL_GRAFFITI_HERO":{"hash":"LOCAL_GRAFFITI_HERO","name":"hero.gif","display_name":"hero.gif","width":1320,"height":720,"file_size":5611067,"file_type":"gif","mime_type":"image/gif","is_image":true,"is_video":false,"is_url":false,"local_path":"/graffiti-city/hero.gif"},"LOCAL_GRAFFITI_FRAME_1":{"hash":"LOCAL_GRAFFITI_FRAME_1","name":"frame-1.jpg","display_name":"frame-1.jpg","width":1086,"height":1448,"file_size":215128,"file_type":"jpg","mime_type":"image/jpeg","is_image":true,"is_video":false,"is_url":false,"local_path":"/graffiti-city/frame-1.jpg"},"LOCAL_GRAFFITI_FRAME_2":{"hash":"LOCAL_GRAFFITI_FRAME_2","name":"frame-2.jpg","display_name":"frame-2.jpg","width":1700,"height":1275,"file_size":191494,"file_type":"jpg","mime_type":"image/jpeg","is_image":true,"is_video":false,"is_url":false,"local_path":"/graffiti-city/frame-2.jpg"},"LOCAL_GRAFFITI_FRAME_3":{"hash":"LOCAL_GRAFFITI_FRAME_3","name":"frame-3.jpg","display_name":"frame-3.jpg","width":1700,"height":1203,"file_size":305756,"file_type":"jpg","mime_type":"image/jpeg","is_image":true,"is_video":false,"is_url":false,"local_path":"/graffiti-city/frame-3.jpg"},"LOCAL_GRAFFITI_FRAME_4":{"hash":"LOCAL_GRAFFITI_FRAME_4","name":"frame-4.jpg","display_name":"frame-4.jpg","width":1643,"height":1700,"file_size":123532,"file_type":"jpg","mime_type":"image/jpeg","is_image":true,"is_video":false,"is_url":false,"local_path":"/graffiti-city/frame-4.jpg"},"LOCAL_GRAFFITI_FRAME_5":{"hash":"LOCAL_GRAFFITI_FRAME_5","name":"frame-5.jpg","display_name":"frame-5.jpg","width":1700,"height":1276,"file_size":257092,"file_type":"jpg","mime_type":"image/jpeg","is_image":true,"is_video":false,"is_url":false,"local_path":"/graffiti-city/frame-5.jpg"},"LOCAL_GRAFFITI_FRAME_6":{"hash":"LOCAL_GRAFFITI_FRAME_6","name":"frame-6.jpg","display_name":"frame-6.jpg","width":1700,"height":1134,"file_size":132084,"file_type":"jpg","mime_type":"image/jpeg","is_image":true,"is_video":false,"is_url":false,"local_path":"/graffiti-city/frame-6.jpg"},"LOCAL_GRAFFITI_FRAME_7":{"hash":"LOCAL_GRAFFITI_FRAME_7","name":"frame-7.jpg","display_name":"frame-7.jpg","width":1700,"height":1275,"file_size":153051,"file_type":"jpg","mime_type":"image/jpeg","is_image":true,"is_video":false,"is_url":false,"local_path":"/graffiti-city/frame-7.jpg"},"LOCAL_GRAFFITI_FRAME_8":{"hash":"LOCAL_GRAFFITI_FRAME_8","name":"frame-8.jpg","display_name":"frame-8.jpg","width":1700,"height":1319,"file_size":115507,"file_type":"jpg","mime_type":"image/jpeg","is_image":true,"is_video":false,"is_url":false,"local_path":"/graffiti-city/frame-8.jpg"}},"home":false}],["$Ld","$Le"],"$Lf"]}],"p":false,"v":null}}]]
+5:[["children",{"s":"graffiti-citydetail","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$6"},"c":"$Q7"}]]
+0:{"P":null,"c":["","graffiti-citydetail",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/flora-portfolio-site/_next/static/chunks/0l4pna9-1e129.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/flora-portfolio-site/_next/static/chunks/3qfy96eoyh-ek.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q5"},"h":{"r":["$","$1","h",{"children":[null,["$","$L11",null,{"children":"$L12"}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L16"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$17",[["$","link","0",{"rel":"stylesheet","href":"/flora-portfolio-site/_next/static/chunks/0l4pna9-1e129.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"zv6qOsN7ves2T01-LFyyL"}
+18:I[97367,["$2"],"OutletBoundary"]
+6:C
+d:["$","script","script-0",{"src":"/flora-portfolio-site/_next/static/chunks/13jyijrxk8pjs.js","async":true,"nonce":"$undefined"}]
+e:["$","script","script-1",{"src":"/flora-portfolio-site/_next/static/chunks/3gaiav58bln17.js","async":true,"nonce":"$undefined"}]
+f:["$","$L18",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+12:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+16:[["$","title","0",{"children":"Graffiti City/detail — Flora.Design copy"}],["$","meta","1",{"name":"description","content":"Flora Fang’s portfolio: publication design, typography, illustration, and branding."}]]
+19:null

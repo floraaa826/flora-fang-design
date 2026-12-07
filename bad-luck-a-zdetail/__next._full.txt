@@ -1,0 +1,81 @@
+1:"$Sreact.fragment"
+2:"/flora-portfolio-site/_next/static/chunks/3qfy96eoyh-ek.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+8:"/flora-portfolio-site/_next/static/chunks/13jyijrxk8pjs.js"
+9:"/flora-portfolio-site/_next/static/chunks/3gaiav58bln17.js"
+a:I[89594,["$2","$8","$9"],"Portfolio"]
+f:"ViewportBoundary"
+10:I[97367,["$2"],"$f"]
+12:"MetadataBoundary"
+13:I[97367,["$2"],"$12"]
+14:"$Sreact.suspense"
+16:I[68027,["$2"],"default",1]
+:HL["/flora-portfolio-site/_next/static/chunks/0l4pna9-1e129.css","style"]
+6:X
+b:T780,<a aria-label="Close project" class="project-overlay-close" href="#" rel="close-overlay"><span>Close project</span></a><column-set gutter="1"><column-unit slot="0" span="11"><b><h2>Bad Luck A-Z</h2><a href="projects" rel="history">                                                                                                                                                 <b><br />
+</b></a><br />
+<br />
+</b></column-unit><column-unit slot="1" span="1"><b><a href="projects" rel="history"><b></b></a></b><div style="text-align: right"><b></b></div></column-unit></column-set><column-set><column-unit slot="0" span="6"><div class="project-description" style="margin-block:0.8em 1.5em">This project is inspired by my personal unlucky experiences, such as spilling a freshly purchased drink, opening an earphone case to find one missing, or receiving a cake stuck to its packaging. Each illustration is associated with a letter from A to Z, serving as a playful framework to explore these moments.<br />I transformed them into interactive illustrations, allowing the audience to directly engage with these amusingly unfortunate events.</div></column-unit><column-unit slot="1" span="4"></column-unit><column-unit slot="2" span="1"></column-unit><column-unit slot="3" span="1"></column-unit></column-set><gallery-freeform mobile-gutter="2rem"><media-item freeform-scale="72.80" grid-span="2" hash="C2862817040095457098283656681325" limit-by="width" rotation="0" scale="72.80"></media-item></gallery-freeform><column-set gutter="1"><column-unit slot="0" span="9"><br />
+
+
+
+
+
+
+
+
+
+
+
+<br />
+
+
+
+
+
+
+
+
+
+
+
+<media-item hash="R2862817088056991689928490882925" scale="100%"></media-item><br />
+
+
+
+
+
+
+
+
+
+
+
+<br />
+<br />
+<span class="subtitle"></span><br />
+
+
+
+<br />
+
+
+
+<br />
+
+
+
+
+
+</column-unit><column-unit slot="1" span="3"></column-unit></column-set><br />7:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$La",null,{"pages":[{"id":"L3112417868","slug":"bad-luck-a-zdetail","title":"bad luck A-Z/detail","kind":"project","file":"bad-luck-a-zdetail.html","cssFile":"bad-luck-a-zdetail.css","content":"$b","css":"[id=\"L3112417868\"].page {\n\t--page-backdrop-filter: blur(0.3rem);\n}\n\n[id=\"L3112417868\"] .page-content {\n\tbackground-color: rgba(0, 0, 0, 0.89);\n}\n\n[id=\"L3112417868\"] .page-layout {\n\tpadding: 0rem;\n\tpadding-top: 14rem;\n}"}],"media":{"C2862817040095457098283656681325":{"id":76987879,"display_name":"2132775250.png","name":"2132775250.png","hash":"C2862817040095457098283656681325","width":2079,"height":1470,"file_size":3757024,"file_size_human":"3.6MB","file_type":"png","mime_type":"image/png","is_image":true,"is_video":false,"is_url":false,"in_use":true,"created_at":"2026-03-29T05:20:22.911028Z","updated_at":"2026-03-29T05:20:22.911028Z","local_path":"/images/C2862817040095457098283656681325--2132775250.png"},"R2862817088056991689928490882925":{"id":76987881,"display_name":"2132775251.png","name":"2132775251.png","hash":"R2862817088056991689928490882925","width":2079,"height":1470,"file_size":3717177,"file_size_human":"3.5MB","file_type":"png","mime_type":"image/png","is_image":true,"is_video":false,"is_url":false,"in_use":true,"created_at":"2026-03-29T05:20:25.429904Z","updated_at":"2026-03-29T05:20:25.429904Z","local_path":"/images/R2862817088056991689928490882925--2132775251.png"}},"home":false}],["$Lc","$Ld"],"$Le"]}],"p":false,"v":null}}]]
+5:[["children",{"s":"bad-luck-a-zdetail","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$6"},"c":"$Q7"}]]
+0:{"P":null,"c":["","bad-luck-a-zdetail",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/flora-portfolio-site/_next/static/chunks/0l4pna9-1e129.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/flora-portfolio-site/_next/static/chunks/3qfy96eoyh-ek.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q5"},"h":{"r":["$","$1","h",{"children":[null,["$","$L10",null,{"children":"$L11"}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":"$L15"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$16",[["$","link","0",{"rel":"stylesheet","href":"/flora-portfolio-site/_next/static/chunks/0l4pna9-1e129.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"zv6qOsN7ves2T01-LFyyL"}
+17:I[97367,["$2"],"OutletBoundary"]
+6:C
+c:["$","script","script-0",{"src":"/flora-portfolio-site/_next/static/chunks/13jyijrxk8pjs.js","async":true,"nonce":"$undefined"}]
+d:["$","script","script-1",{"src":"/flora-portfolio-site/_next/static/chunks/3gaiav58bln17.js","async":true,"nonce":"$undefined"}]
+e:["$","$L17",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+11:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+15:[["$","title","0",{"children":"bad luck A-Z/detail — Flora.Design copy"}],["$","meta","1",{"name":"description","content":"Flora Fang’s portfolio: publication design, typography, illustration, and branding."}]]
+18:null

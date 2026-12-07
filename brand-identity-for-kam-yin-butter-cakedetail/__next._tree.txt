@@ -1,0 +1,4 @@
+:HL["/flora-portfolio-site/_next/static/chunks/0l4pna9-1e129.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"brand-identity-for-kam-yin-butter-cakedetail","h":96,"c":"$Q2"}]]
+0:{"b":"zv6qOsN7ves2T01-LFyyL","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

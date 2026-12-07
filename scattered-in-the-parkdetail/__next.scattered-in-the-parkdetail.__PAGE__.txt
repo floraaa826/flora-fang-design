@@ -1,0 +1,145 @@
+1:"$Sreact.fragment"
+2:"/flora-portfolio-site/_next/static/chunks/3qfy96eoyh-ek.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+b:"/flora-portfolio-site/_next/static/chunks/13jyijrxk8pjs.js"
+c:"/flora-portfolio-site/_next/static/chunks/3gaiav58bln17.js"
+d:I[89594,["$2","$b","$c"],"Portfolio"]
+14:"ViewportBoundary"
+15:I[97367,["$2"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$2"],"$16"]
+18:"$Sreact.suspense"
+:HL["/flora-portfolio-site/_next/static/chunks/0l4pna9-1e129.css","style"]
+6:X
+9:X
+9:C
+e:T1676,<a aria-label="Close project" class="project-overlay-close" href="#" rel="close-overlay"><span>Close project</span></a>
+<header class="scatter-intro">
+  <h2>Scattered In The Park</h2>
+  <div class="scatter-intro-columns">
+    <p class="scatter-category">Experimental Image Making / Poster Design / Motion Graphics</p>
+    <p class="scatter-description">Scattered in the Park explores how discarded objects become traces of human presence in natural spaces. Through collecting litter from three areas of Prospect Park, the project examines how different activities leave distinct marks on the environment. These observations are translated into two visual forms: a series of black-and-white experimental posters exploring spatial arrangements and textures, and a moving-image piece capturing these traces through motion.</p>
+  </div>
+</header>
+<section class="scatter-posters" aria-label="Poster exploration">
+  <h3>Poster Exploration</h3>
+  <figure class="scatter-approach">
+    <div class="scatter-poster-grid">
+      <media-item hash="I2862611823277370548347390662509" alt="Spatial mapping poster with white litter silhouettes on a dark ground"></media-item>
+      <media-item hash="K2862611888578844569279203383149" alt="Spatial mapping poster with overlapping inked objects"></media-item>
+      <media-item hash="E2862611862181553799800835020653" alt="Spatial mapping poster with circular marks on a light surface"></media-item>
+    </div>
+    <figcaption><strong>Visual Approach 01 — Spatial Mapping</strong> <em>Arranging collected litter according to the geographical outlines of three selected areas in Prospect Park.</em></figcaption>
+  </figure>
+  <figure class="scatter-approach">
+    <div class="scatter-poster-grid">
+      <media-item hash="T2862611979613526573035840608109" alt="Scattered distribution poster with white marks on dark ground"></media-item>
+      <media-item hash="M2862611949287079315857337751405" alt="Scattered distribution poster with ink stamps on wood texture"></media-item>
+      <media-item hash="U2862611918241209039804162381677" alt="Scattered distribution poster with black marks among foliage"></media-item>
+    </div>
+    <figcaption><strong>Visual Approach 02 — Spatial Mapping</strong> <em>Arranging collected litter based on its scattered distribution, exploring the spatial traces of human activity.</em></figcaption>
+  </figure>
+</section>
+<section class="scatter-research" aria-label="Field research and image-making">
+  <media-item hash="LOCAL_SCATTER_FIELD_RESEARCH" alt="Collage of litter collected across three areas of Prospect Park"></media-item>
+  <div class="scatter-research-side">
+    <div class="scatter-process-grid">
+      <media-item hash="LOCAL_SCATTER_PROCESS_01" alt="Preparing collected litter for image-making"></media-item>
+      <media-item hash="LOCAL_SCATTER_PROCESS_02" alt="Collected litter arranged on paper"></media-item>
+      <media-item hash="LOCAL_SCATTER_PROCESS_03" alt="Applying ink to litter for stamping"></media-item>
+      <media-item hash="LOCAL_SCATTER_PROCESS_04" alt="An ink impression on paper"></media-item>
+    </div>
+    <div class="scatter-callout"><h3>Field Research &amp; Image-Making</h3><p>Collecting litter from three areas of Prospect Park, then using ink stamping and scanning to create layered textures that evoke the overlapping and trampling of discarded objects.</p></div>
+  </div>
+</section>
+<section class="scatter-exhibition" aria-label="Exhibition mockups">
+  <media-item hash="LOCAL_SCATTER_GALLERY_01" alt="Three spatial mapping posters displayed in an exhibition gallery"></media-item>
+  <media-item hash="LOCAL_SCATTER_GALLERY_02" alt="Three scattered distribution posters displayed in the same gallery"></media-item>
+</section>
+<section class="scatter-motion" aria-label="Moving image exploration">
+  <div class="scatter-motion-intro"><h3>Moving Image Exploration</h3><p>Using the same collected elements, I created a moving image that explores the atmosphere of Prospect Park through sound, motion, and rhythm, offering a more sensory interpretation of human traces in the environment.</p></div>
+  <div class="scatter-motion-grid">
+    <media-item hash="LOCAL_SCATTER_MOTION_01" alt="Chapter one: Rush"></media-item>
+    <media-item hash="LOCAL_SCATTER_MOTION_02" alt="Cyclists in motion"></media-item>
+    <media-item hash="LOCAL_SCATTER_MOTION_03" alt="Footsteps on pavement"></media-item>
+    <media-item hash="LOCAL_SCATTER_MOTION_04" alt="Discarded objects on leaf-covered ground"></media-item>
+    <media-item hash="LOCAL_SCATTER_MOTION_05" alt="Litter silhouettes on leaves"></media-item>
+    <media-item hash="LOCAL_SCATTER_MOTION_06" alt="Chapter two: Resting Chaos"></media-item>
+    <media-item hash="LOCAL_SCATTER_MOTION_07" alt="Activities on the lawn"></media-item>
+    <media-item hash="LOCAL_SCATTER_MOTION_08" alt="Overlapping scenes on the lawn"></media-item>
+    <media-item hash="LOCAL_SCATTER_MOTION_09" alt="Litter silhouettes on grass"></media-item>
+    <media-item hash="LOCAL_SCATTER_MOTION_10" alt="Accumulated silhouettes on grass"></media-item>
+    <media-item hash="LOCAL_SCATTER_MOTION_11" alt="Chapter three: the park tunnel"></media-item>
+    <media-item hash="LOCAL_SCATTER_MOTION_12" alt="Empty park benches"></media-item>
+    <media-item hash="LOCAL_SCATTER_MOTION_13" alt="Object silhouettes on paving stones"></media-item>
+    <media-item hash="LOCAL_SCATTER_MOTION_14" alt="Layered images of park benches"></media-item>
+    <media-item hash="LOCAL_SCATTER_MOTION_15" alt="Accumulated silhouettes on paving stones"></media-item>
+  </div>
+  <div class="scatter-video"><media-item hash="Q2862627035458657909223969003373" browser-default="true" disable-zoom="true"></media-item></div>
+</section>
+f:T1091,/* Scattered in the Park — match the supplied editorial mockup. */
+#D1580898499.page, #D1580898499 .page-layout, #D1580898499 .page-content { background: #fff !important; color: #171717 !important; }
+#D1580898499 .page-layout, #D1580898499 .page-content { padding: 0 !important; border: 0 !important; max-width: none !important; }
+#D1580898499 bodycopy { display: block; font-family: Arial, Helvetica, sans-serif; line-height: 1.45; }
+#D1580898499 p, #D1580898499 figure, #D1580898499 h3 { margin: 0; color: inherit; }
+#D1580898499 media-item { display: block; width: 100% !important; max-width: none !important; min-width: 0; }
+#D1580898499 media-item figure { display: block; width: 100%; }
+#D1580898499 .original-image { display: block; width: 100%; height: auto; object-fit: contain; }
+#D1580898499 .scatter-intro { padding: clamp(28px,4vw,72px) 3.8% clamp(24px,2.7vw,52px); }
+#D1580898499 .scatter-intro h2 { margin: 0 0 clamp(12px,1.6vw,28px); font: 700 clamp(32px,4.2vw,76px)/1.08 Arial, Helvetica, sans-serif; letter-spacing: -.035em; color: #171717; }
+#D1580898499 .scatter-intro-columns { display: grid; grid-template-columns: 51% minmax(0,1fr); gap: 3%; align-items: start; }
+#D1580898499 .scatter-category { font-size: clamp(13px,1.35vw,23px); line-height: 1.4; }
+#D1580898499 .scatter-description, #D1580898499 .scatter-motion-intro, #D1580898499 .scatter-callout { font-size: clamp(14px,1.16vw,20px); line-height: 1.48; }
+#D1580898499 h3 { font: 700 clamp(14px,1.35vw,23px)/1.4 Arial,Helvetica,sans-serif; }
+#D1580898499 .scatter-posters { padding: 2.6% 3.8% 0; }
+#D1580898499 .scatter-posters > h3 { margin-bottom: clamp(8px,1vw,18px); }
+#D1580898499 .scatter-poster-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.6%; align-items: start; }
+#D1580898499 .scatter-approach figcaption { display: flex; flex-wrap: wrap; gap: 0 1.1em; margin-top: 4px; font-size: clamp(12px,1.06vw,18px); line-height: 1.45; }
+#D1580898499 .scatter-approach + .scatter-approach { margin-top: 1.7%; }
+#D1580898499 .scatter-research { display: grid; grid-template-columns: 67.8% minmax(0,1fr); gap: 1.8%; align-items: stretch; padding: 6.4% 3.8% 8%; }
+#D1580898499 .scatter-research-side { display: flex; flex-direction: column; justify-content: space-between; gap: 14px; min-width: 0; }
+#D1580898499 .scatter-process-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: clamp(6px,1vw,18px); }
+#D1580898499 .scatter-process-grid .original-image { aspect-ratio: 1.19; object-fit: cover; }
+#D1580898499 .scatter-callout { border: 1px solid #aaa; padding: clamp(12px,1.4vw,24px); }
+#D1580898499 .scatter-callout h3 { font-size: inherit; }
+#D1580898499 .scatter-exhibition { display: grid; gap: 0; }
+#D1580898499 .scatter-motion { padding: 10.5% 3.8% 5%; }
+#D1580898499 .scatter-motion-intro { max-width: 82%; margin-bottom: 3%; }
+#D1580898499 .scatter-motion-grid { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: clamp(10px,1.6vw,28px) 2.5%; }
+#D1580898499 .scatter-motion-grid .original-image { aspect-ratio: 4/3; object-fit: cover; }
+#D1580898499 .scatter-video { margin-top: 6.4%; }
+#D1580898499 .scatter-video iframe { width: 100%; aspect-ratio: 4/3 !important; border: 0; display: block; }
+.content:has(#D1580898499) > .site-footer { margin-top: 0; padding: 2rem 3% 3rem; background: #fff; color: #171717; }
+@media (max-width:800px) {
+  #D1580898499 .scatter-intro { padding: 28px 5% 24px; }
+  #D1580898499 .scatter-intro-columns { grid-template-columns: 1fr; gap: 16px; }
+  #D1580898499 .scatter-category { font-size: 14px; }
+  #D1580898499 .scatter-description { font-size: 15px; }
+  #D1580898499 .scatter-posters { padding: 16px 5% 0; }
+  #D1580898499 .scatter-approach + .scatter-approach { margin-top: 20px; }
+  #D1580898499 .scatter-research { grid-template-columns: 1fr; padding: 34px 5% 40px; gap: 16px; }
+  #D1580898499 .scatter-research-side { gap: 16px; }
+  #D1580898499 .scatter-motion { padding: 36px 5% 24px; }
+  #D1580898499 .scatter-motion-intro { max-width: 100%; margin-bottom: 20px; }
+  #D1580898499 .scatter-motion-grid { gap: 10px; }
+}
+@media (max-width:440px) {
+  #D1580898499 .scatter-motion-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+}
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$Ld",null,{"pages":[{"id":"D1580898499","slug":"scattered-in-the-parkdetail","title":"Scattered In The Park/detail","kind":"project","file":"scattered-in-the-parkdetail.html","cssFile":"scattered-in-the-parkdetail.css","content":"$e","css":"$f"}],"media":{"I2862611823277370548347390662509":{"id":76983630,"display_name":"40_61.82-6-1.png","name":"40_61.82-6-1.png","hash":"I2862611823277370548347390662509","width":1280,"height":1976,"file_size":3605070,"file_size_human":"3.4MB","file_type":"png","mime_type":"image/png","is_image":true,"is_video":false,"is_url":false,"in_use":true,"created_at":"2026-03-29T02:14:57.976004Z","updated_at":"2026-03-29T02:14:57.976004Z","local_path":"/images/I2862611823277370548347390662509--40_61.82-6-1.png"},"K2862611888578844569279203383149":{"id":76983637,"display_name":"40_61.82-4-1.png","name":"40_61.82-4-1.png","hash":"K2862611888578844569279203383149","width":1280,"height":1980,"file_size":3876634,"file_size_human":"3.7MB","file_type":"png","mime_type":"image/png","is_image":true,"is_video":false,"is_url":false,"in_use":true,"created_at":"2026-03-29T02:15:01.530838Z","updated_at":"2026-03-29T02:15:01.530838Z","local_path":"/images/K2862611888578844569279203383149--40_61.82-4-1.png"},"E2862611862181553799800835020653":{"id":76983632,"display_name":"40_61.82-5-1.png","name":"40_61.82-5-1.png","hash":"E2862611862181553799800835020653","width":1280,"height":1980,"file_size":2004143,"file_size_human":"1.9MB","file_type":"png","mime_type":"image/png","is_image":true,"is_video":false,"is_url":false,"in_use":true,"created_at":"2026-03-29T02:15:00.100748Z","updated_at":"2026-03-29T02:15:00.100748Z","local_path":"/images/E2862611862181553799800835020653--40_61.82-5-1.png"},"T2862611979613526573035840608109":{"id":76983643,"display_name":"40_61.82-1.png","name":"40_61.82-1.png","hash":"T2862611979613526573035840608109","width":1252,"height":1936,"file_size":5243636,"file_size_human":"5.0MB","file_type":"png","mime_type":"image/png","is_image":true,"is_video":false,"is_url":false,"in_use":true,"created_at":"2026-03-29T02:15:06.464032Z","updated_at":"2026-03-29T02:15:06.464032Z","local_path":"/images/T2862611979613526573035840608109--40_61.82-1.png"},"M2862611949287079315857337751405":{"id":76983640,"display_name":"40_61.82-2-1.png","name":"40_61.82-2-1.png","hash":"M2862611949287079315857337751405","width":1252,"height":1936,"file_size":4325341,"file_size_human":"4.1MB","file_type":"png","mime_type":"image/png","is_image":true,"is_video":false,"is_url":false,"in_use":true,"created_at":"2026-03-29T02:15:04.824336Z","updated_at":"2026-03-29T02:15:04.824336Z","local_path":"/images/M2862611949287079315857337751405--40_61.82-2-1.png"},"U2862611918241209039804162381677":{"id":76983639,"display_name":"40_61.82-3-1.png","name":"40_61.82-3-1.png","hash":"U2862611918241209039804162381677","width":1252,"height":1936,"file_size":3509158,"file_size_human":"3.3MB","file_type":"png","mime_type":"image/png","is_image":true,"is_video":false,"is_url":false,"in_use":true,"created_at":"2026-03-29T02:15:03.120530Z","updated_at":"2026-03-29T02:15:03.120530Z","local_path":"/images/U2862611918241209039804162381677--40_61.82-3-1.png"},"LOCAL_SCATTER_FIELD_RESEARCH":{"hash":"LOCAL_SCATTER_FIELD_RESEARCH","name":"field-research.jpg","width":1900,"height":1206,"file_size":1016660,"file_type":"jpg","mime_type":"image/jpeg","is_image":true,"is_video":false,"is_url":false,"local_path":"/images/scattered-in-the-park/field-research.jpg"},"LOCAL_SCATTER_PROCESS_01":{"hash":"LOCAL_SCATTER_PROCESS_01","name":"process-01.jpg","width":470,"height":399,"file_size":65904,"file_type":"jpg","mime_type":"image/jpeg","is_image":true,"is_video":false,"is_url":false,"local_path":"/images/scattered-in-the-park/process-01.jpg"},"LOCAL_SCATTER_PROCESS_02":{"hash":"LOCAL_SCATTER_PROCESS_02","name":"process-02.jpg","width":480,"height":399,"file_size":55522,"file_type":"jpg","mime_type":"image/jpeg","is_image":true,"is_video":false,"is_url":false,"local_path":"/images/scattered-in-the-park/process-02.jpg"},"LOCAL_SCATTER_PROCESS_03":{"hash":"LOCAL_SCATTER_PROCESS_03","name":"process-03.jpg","width":470,"height":396,"file_size":45307,"file_type":"jpg","mime_type":"image/jpeg","is_image":true,"is_video":false,"is_url":false,"local_path":"/images/scattered-in-the-park/process-03.jpg"},"LOCAL_SCATTER_PROCESS_04":{"hash":"LOCAL_SCATTER_PROCESS_04","name":"process-04.jpg","width":480,"height":396,"file_size":40384,"file_type":"jpg","mime_type":"image/jpeg","is_image":true,"is_video":false,"is_url":false,"local_path":"/images/scattered-in-the-park/process-04.jpg"},"LOCAL_SCATTER_GALLERY_01":{"hash":"LOCAL_SCATTER_GALLERY_01","name":"gallery-01.jpg","width":1954,"height":1220,"file_size":899842,"file_type":"jpg","mime_type":"image/jpeg","is_image":true,"is_video":false,"is_url":false,"local_path":"/images/scattered-in-the-park/gallery-01.jpg"},"LOCAL_SCATTER_GALLERY_02":{"hash":"LOCAL_SCATTER_GALLERY_02","name":"gallery-02.jpg","width":1954,"height":1220,"file_size":824538,"file_type":"jpg","mime_type":"image/jpeg","is_image":true,"is_video":false,"is_url":false,"local_path":"/images/scattered-in-the-park/gallery-02.jpg"},"LOCAL_SCATTER_MOTION_01":{"hash":"LOCAL_SCATTER_MOTION_01","name":"motion-01.jpg","width":582,"height":438,"file_size":110922,"file_type":"jpg","mime_type":"image/jpeg","is_image":true,"is_video":false,"is_url":false,"local_path":"/images/scattered-in-the-park/motion-01.jpg"},"LOCAL_SCATTER_MOTION_02":{"hash":"LOCAL_SCATTER_MOTION_02","name":"motion-02.jpg","width":580,"height":434,"file_size":91279,"file_type":"jpg","mime_type":"image/jpeg","is_image":true,"is_video":false,"is_url":false,"local_path":"/images/scattered-in-the-park/motion-02.jpg"},"LOCAL_SCATTER_MOTION_03":{"hash":"LOCAL_SCATTER_MOTION_03","name":"motion-03.jpg","width":570,"height":426,"file_size":110560,"file_type":"jpg","mime_type":"image/jpeg","is_image":true,"is_video":false,"is_url":false,"local_path":"/images/scattered-in-the-park/motion-03.jpg"},"LOCAL_SCATTER_MOTION_04":{"hash":"LOCAL_SCATTER_MOTION_04","name":"motion-04.jpg","width":572,"height":428,"file_size":132123,"file_type":"jpg","mime_type":"image/jpeg","is_image":true,"is_video":false,"is_url":false,"local_path":"/images/scattered-in-the-park/motion-04.jpg"},"LOCAL_SCATTER_MOTION_05":{"hash":"LOCAL_SCATTER_MOTION_05","name":"motion-05.jpg","width":572,"height":428,"file_size":131954,"file_type":"jpg","mime_type":"image/jpeg","is_image":true,"is_video":false,"is_url":false,"local_path":"/images/scattered-in-the-park/motion-05.jpg"},"LOCAL_SCATTER_MOTION_06":{"hash":"LOCAL_SCATTER_MOTION_06","name":"motion-06.jpg","width":584,"height":436,"file_size":97730,"file_type":"jpg","mime_type":"image/jpeg","is_image":true,"is_video":false,"is_url":false,"local_path":"/images/scattered-in-the-park/motion-06.jpg"},"LOCAL_SCATTER_MOTION_07":{"hash":"LOCAL_SCATTER_MOTION_07","name":"motion-07.jpg","width":582,"height":436,"file_size":99082,"file_type":"jpg","mime_type":"image/jpeg","is_image":true,"is_video":false,"is_url":false,"local_path":"/images/scattered-in-the-park/motion-07.jpg"},"LOCAL_SCATTER_MOTION_08":{"hash":"LOCAL_SCATTER_MOTION_08","name":"motion-08.jpg","width":572,"height":438,"file_size":85880,"file_type":"jpg","mime_type":"image/jpeg","is_image":true,"is_video":false,"is_url":false,"local_path":"/images/scattered-in-the-park/motion-08.jpg"},"LOCAL_SCATTER_MOTION_09":{"hash":"LOCAL_SCATTER_MOTION_09","name":"motion-09.jpg","width":582,"height":436,"file_size":162280,"file_type":"jpg","mime_type":"image/jpeg","is_image":true,"is_video":false,"is_url":false,"local_path":"/images/scattered-in-the-park/motion-09.jpg"},"LOCAL_SCATTER_MOTION_10":{"hash":"LOCAL_SCATTER_MOTION_10","name":"motion-10.jpg","width":588,"height":440,"file_size":143905,"file_type":"jpg","mime_type":"image/jpeg","is_image":true,"is_video":false,"is_url":false,"local_path":"/images/scattered-in-the-park/motion-10.jpg"},"LOCAL_SCATTER_MOTION_11":{"hash":"LOCAL_SCATTER_MOTION_11","name":"motion-11.jpg","width":582,"height":438,"file_size":87148,"file_type":"jpg","mime_type":"image/jpeg","is_image":true,"is_video":false,"is_url":false,"local_path":"/images/scattered-in-the-park/motion-11.jpg"},"LOCAL_SCATTER_MOTION_12":{"hash":"LOCAL_SCATTER_MOTION_12","name":"motion-12.jpg","width":584,"height":438,"file_size":135020,"file_type":"jpg","mime_type":"image/jpeg","is_image":true,"is_video":false,"is_url":false,"local_path":"/images/scattered-in-the-park/motion-12.jpg"},"LOCAL_SCATTER_MOTION_13":{"hash":"LOCAL_SCATTER_MOTION_13","name":"motion-13.jpg","width":584,"height":438,"file_size":139833,"file_type":"jpg","mime_type":"image/jpeg","is_image":true,"is_video":false,"is_url":false,"local_path":"/images/scattered-in-the-park/motion-13.jpg"},"LOCAL_SCATTER_MOTION_14":{"hash":"LOCAL_SCATTER_MOTION_14","name":"motion-14.jpg","width":586,"height":438,"file_size":147581,"file_type":"jpg","mime_type":"image/jpeg","is_image":true,"is_video":false,"is_url":false,"local_path":"/images/scattered-in-the-park/motion-14.jpg"},"LOCAL_SCATTER_MOTION_15":{"hash":"LOCAL_SCATTER_MOTION_15","name":"motion-15.jpg","width":584,"height":438,"file_size":122025,"file_type":"jpg","mime_type":"image/jpeg","is_image":true,"is_video":false,"is_url":false,"local_path":"/images/scattered-in-the-park/motion-15.jpg"},"Q2862627035458657909223969003373":{"id":76983957,"display_name":"The Scattered Symphony","name":"The Scattered Symphony","hash":"Q2862627035458657909223969003373","width":200,"height":150,"mime_type":"text/uri-list","is_image":false,"is_video":false,"is_url":true,"in_use":true,"url":"https://youtu.be/RzxRzh8c4To?si=ssKeEzUQaP95Q8gP","url_id":"RzxRzh8c4To","url_thumb":"https://i.ytimg.com/vi/RzxRzh8c4To/hqdefault.jpg","url_type":"youtube","created_at":"2026-03-29T02:28:42.653303Z","updated_at":"2026-03-29T02:28:42.653303Z","local_path":null}},"home":false}],["$L10","$L11"],"$L12"]}],"p":"$@13","v":null,"s":"$6"}}]]
+7:[["children",{"s":"scattered-in-the-parkdetail","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@8","v":"$9","s":"$6"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/flora-portfolio-site/_next/static/chunks/0l4pna9-1e129.css","precedence":"next"}],["$","script","script-0",{"src":"/flora-portfolio-site/_next/static/chunks/3qfy96eoyh-ek.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Scattered In The Park/detail — Flora.Design copy"}],["$","meta","1",{"name":"description","content":"Flora Fang’s portfolio: publication design, typography, illustration, and branding."}]]}]}],null]}],null]}],"p":"$@19","v":null,"s":"$6"}},"a":"$@1a","u":"$@1b","b":"zv6qOsN7ves2T01-LFyyL"}
+1c:I[97367,["$2"],"OutletBoundary"]
+10:["$","script","script-0",{"src":"/flora-portfolio-site/_next/static/chunks/13jyijrxk8pjs.js","async":true}]
+11:["$","script","script-1",{"src":"/flora-portfolio-site/_next/static/chunks/3gaiav58bln17.js","async":true}]
+12:["$","$L1c",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]
+6:300
+1d:null
+1b:true
+6:C
+1a:0
+8:"$undefined"
+5:"$undefined"
+19:"$undefined"
+13:"$undefined"

@@ -1,0 +1,48 @@
+1:"$Sreact.fragment"
+2:"/flora-portfolio-site/_next/static/chunks/3qfy96eoyh-ek.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+8:"/flora-portfolio-site/_next/static/chunks/13jyijrxk8pjs.js"
+9:"/flora-portfolio-site/_next/static/chunks/3gaiav58bln17.js"
+a:I[89594,["$2","$8","$9"],"Portfolio"]
+f:"ViewportBoundary"
+10:I[97367,["$2"],"$f"]
+12:"MetadataBoundary"
+13:I[97367,["$2"],"$12"]
+14:"$Sreact.suspense"
+16:I[68027,["$2"],"default",1]
+:HL["/flora-portfolio-site/_next/static/chunks/0l4pna9-1e129.css","style"]
+6:X
+b:T755,<div style="background:#fff;color:#000;font-family:Arial, sans-serif;font-size:clamp(15px,1.83vw,38px);line-height:1.4;padding:2vw 1.8vw 5vw"><column-set gutter="0rem" mobile-gutter="2rem"><column-unit slot="0"><div style="font-size:clamp(38px,4.8vw,100px);line-height:1.05;font-weight:700;margin-bottom:clamp(22px,2.8vw,58px)"><span class="florafang"><br />
+Flora Fang</span></div><div style="width:89%;max-width:580px"><br />
+<media-item alt="Flora Fang holding a publication she designed" hash="O3229472394482617287088263403373" scale="74.8%"></media-item></div><br />
+<br />
+<br />
+<div style="margin-top:clamp(16px,2vw,42px)"><span class="info">Hi, I&#x27;m Flora, a New York-based graphic designer specializing in publication design, typography, type design, illustration, and branding. I enjoy exploring new approaches, experimenting with different mediums, and bringing fresh perspectives to my work.</span></div></column-unit><column-unit class="about-spacer" slot="1"></column-unit><column-unit slot="2"><div style="font-weight:700;margin-bottom:clamp(18px,2.7vw,56px)"><span class="caption">Education</span></div><div><span class="caption-copy">Pratt Institute, New York, NY<br />M.F.A. in Communication Design<br />Macau University of Science and Technology, Macau, China<br />B.A. in Visual Communication Design</span><span class="info"><br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br /><br />
+</span><span class="caption">Contact Me :)</span><br />
+<br />
+</div><div><span class="caption-copy">(+1) 929 441 9220<br />@f10ra_archive<br /><a href="mailto:zfang32@pratt.edu" style="color:#000;text-decoration:underline">zfang32@pratt.edu</a><br /><a href="https://www.linkedin.com/in/zhiling-flora-fang" style="color:#000;text-decoration:underline">Find me on LinkedIn</a></span></div></column-unit></column-set></div>
+7:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$La",null,{"pages":[{"id":"I2731222457","slug":"information","title":"Information","kind":"section","file":"information.html","cssFile":"information.css","content":"$b","css":"[id=\"I2731222457\"] .page-content {\n\ttext-align: left;\n\tpadding-top: 12rem;\n\tbackground-color: rgba(255, 255, 255, 0.76);\n\tborder-color: #ffffff;\n\tborder-radius: 0rem;\n\tborder-width: 0.5rem;\n}\n\n[id=\"I2731222457\"] .page-layout {\n\tpadding: 0rem;\n\tpadding-top: 0.0rem;\n\tpadding-right: 0.0rem;\n}\n\n[id=\"I2731222457\"].page {\n\t--page-backdrop-filter: blur(0.22rem);\n\tbackground-color: rgba(255, 255, 255, 0.53);\n}"}],"media":{"O3229472394482617287088263403373":{"id":90584155,"display_name":"e0887ae5ccaf3163d072f51a553a2e.jpg","name":"e0887ae5ccaf3163d072f51a553a2e.jpg","hash":"O3229472394482617287088263403373","width":991,"height":1069,"file_size":195254,"file_size_human":"190.7KB","file_type":"jpg","mime_type":"image/jpeg","is_image":true,"is_video":false,"is_url":false,"in_use":true,"created_at":"2026-11-14T06:34:09.497104Z","updated_at":"2026-11-14T06:34:09.497104Z","local_path":"/images/O3229472394482617287088263403373--e0887ae5ccaf3163d072f51a553a2e.jpg"}},"home":true}],["$Lc","$Ld"],"$Le"]}],"p":false,"v":null}}]]
+5:[["children",{"s":"information","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$6"},"c":"$Q7"}]]
+0:{"P":null,"c":["","information",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/flora-portfolio-site/_next/static/chunks/0l4pna9-1e129.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/flora-portfolio-site/_next/static/chunks/3qfy96eoyh-ek.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q5"},"h":{"r":["$","$1","h",{"children":[null,["$","$L10",null,{"children":"$L11"}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":"$L15"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$16",[["$","link","0",{"rel":"stylesheet","href":"/flora-portfolio-site/_next/static/chunks/0l4pna9-1e129.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"zv6qOsN7ves2T01-LFyyL"}
+17:I[97367,["$2"],"OutletBoundary"]
+6:C
+c:["$","script","script-0",{"src":"/flora-portfolio-site/_next/static/chunks/13jyijrxk8pjs.js","async":true,"nonce":"$undefined"}]
+d:["$","script","script-1",{"src":"/flora-portfolio-site/_next/static/chunks/3gaiav58bln17.js","async":true,"nonce":"$undefined"}]
+e:["$","$L17",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+11:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+15:[["$","title","0",{"children":"Information — Flora.Design copy"}],["$","meta","1",{"name":"description","content":"Flora Fang’s portfolio: publication design, typography, illustration, and branding."}]]
+18:null
